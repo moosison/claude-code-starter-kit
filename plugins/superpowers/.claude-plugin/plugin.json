@@ -1,0 +1,11 @@
+{
+  "name": "superpowers",
+  "version": "1.0.0",
+  "description": "Supercharge your Claude Code workflow with productivity-boosting skills and commands",
+  "author": {
+    "name": "Claude Plugins Official"
+  },
+  "license": "MIT",
+  "keywords": ["productivity", "workflow", "utilities"],
+  "skills": "./skills"
+}

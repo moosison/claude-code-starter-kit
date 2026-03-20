@@ -1,0 +1,20 @@
+{
+  "name": "starter-kit-plugins",
+  "owner": {
+    "name": "Claude Plugins Official",
+    "email": "plugins@claude.ai"
+  },
+  "metadata": {
+    "description": "Official Claude Code plugin marketplace",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "Supercharge your Claude Code workflow with productivity-boosting skills and commands",
+      "version": "1.0.0"
+    }
+  ]
+}
